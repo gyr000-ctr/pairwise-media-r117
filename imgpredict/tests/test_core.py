@@ -2,7 +2,7 @@ import math
 
 import pytest
 
-import imgpredict
+import imgpredict as predict
 
 def _raises(fn, exc=ValueError):
     try:
