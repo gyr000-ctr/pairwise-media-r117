@@ -1,1 +1,43 @@
-from .core import *  # noqa: F401,F403
+"""imgpoissonblend：纯标准库的泊松无缝融合（梯度域拼接 + Dirichlet 边界）。"""
+
+from .core import (  # noqa: F401
+    PoissonBlend,
+    blend,
+    poisson_blend,
+    PoissonBlendError,
+    InvalidIterationsError,
+    GridShapeError,
+    InvalidImageError,
+    NonFiniteInputError,
+    NaNInputError,
+    InfiniteInputError,
+    MaskShapeError,
+    InvalidMaskError,
+    MaskError,
+    FullMaskError,
+    WholeImageMaskError,
+    EmptyRegionError,
+    EmptyMaskError,
+    InvalidRegionError,
+)
+
+__all__ = [
+    "PoissonBlend",
+    "blend",
+    "poisson_blend",
+    "PoissonBlendError",
+    "InvalidIterationsError",
+    "GridShapeError",
+    "InvalidImageError",
+    "NonFiniteInputError",
+    "NaNInputError",
+    "InfiniteInputError",
+    "MaskShapeError",
+    "InvalidMaskError",
+    "MaskError",
+    "FullMaskError",
+    "WholeImageMaskError",
+    "EmptyRegionError",
+    "EmptyMaskError",
+    "InvalidRegionError",
+]
